@@ -1,0 +1,24 @@
+# AI OPC 方向咨询 Skill
+
+面向想了解 AI 副业、一人业务或独立职业方向的人。带着一个模糊愿望或已有想法开始，AI 会每次问一个问题，根据你的经历、约束和目标，帮你梳理可试的方向、起步实验和对应的 AI 学习任务。需要时，可比较五年收入情景和转全职条件。
+
+## 快速开始
+
+在 Codex 中，把包含 `SKILL.md` 的整个 `ai-opc-advisor` 文件夹放到工作区的 `.agents/skills/` 下，保留 `references/`。打开该工作区的新对话，输入以下任一句。发现 Skill 的位置与调用方式见 [Codex Skills 文档](https://learn.chatgpt.com/docs/build-skills)。
+
+```text
+$ai-opc-advisor 我想做 AI 副业，但还没有具体方向。请先采访我，每次问一个问题。
+```
+
+```text
+$ai-opc-advisor 我想帮小型博物馆用 AI 整理公开展品资料。结合我的背景评估这个想法，最后给我三条路线和五年收入推演。
+```
+
+在支持 [Agent Skills](https://agentskills.io/specification) 的其他客户端，按其方式导入整个目录。普通聊天也可以把 `SKILL.md` 作为说明贴入对话，做收入推演时同时提供 `references/income-scenarios.md`。
+
+## 文件
+
+- [`SKILL.md`](SKILL.md) 提供逐问访谈、四象限梳理、三条路线与试做流程。
+- [`references/income-scenarios.md`](references/income-scenarios.md) 提供收入定义、计算方法和完全虚构的算例。
+
+这是一套独立改编的规划练习。思路来自 [Dan Koe 的 Human 3.0](https://thedankoe.com/letters/human-3-0-a-map-to-reach-the-top-1/) 和 [Designing Your Life 的奥德赛计划](https://designingyour.life/insights/the-magic-of-odysseys-prototyping-your-future-with-designing-your-life/)。
