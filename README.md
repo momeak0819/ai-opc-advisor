@@ -19,6 +19,8 @@ $ai-opc-advisor 我想帮小型博物馆用 AI 整理公开展品资料。结合
 ## 文件
 
 - [`SKILL.md`](SKILL.md) 提供逐问访谈、四象限梳理、三条路线与试做流程。
+- [Human 3.0 访谈与判断指南](references/human-3-interview.md) 提供追问线索、分级证据、变化阶段、能力区分和跨象限分析。
+- [奥德赛路线与原型指南](references/odyssey-planning.md) 提供三种五年生活的设计方法、四项仪表与原型选择规则。
 - [`references/income-scenarios.md`](references/income-scenarios.md) 提供收入定义、计算方法和完全虚构的算例。
 
 这是一套独立改编的规划练习。思路来自 [Dan Koe 的 Human 3.0](https://thedankoe.com/letters/human-3-0-a-map-to-reach-the-top-1/) 和 [Designing Your Life 的奥德赛计划](https://designingyour.life/insights/the-magic-of-odysseys-prototyping-your-future-with-designing-your-life/)。
